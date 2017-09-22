@@ -30,8 +30,11 @@ Passengers, flight crew and identity details are mapped onto a flight
 The flight traffic details are mentioned as well
 Displaying all the details in Output at a given time
 Failed Output: 
+
 https://github.com/Tvamshi13/CS5590Python2017/blob/master/Lab2/Lab2_Exercise%203%20-%20Failed%20Output.png
+
 Success Output:
+
 https://github.com/Tvamshi13/CS5590Python2017/blob/master/Lab2/Lab2_Exercise%203%20-%20Success%20Output.png
 
 
@@ -41,4 +44,5 @@ Answer:
 Importing numpy package
 Generating random vector
 Appending maximum value 100 to the vector
+
 https://github.com/Tvamshi13/CS5590Python2017/blob/master/Lab2/Lab2_Exercise%204%20Output.png 
