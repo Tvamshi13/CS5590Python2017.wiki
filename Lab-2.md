@@ -44,4 +44,4 @@ Importing numpy package
 Generating random vector
 Appending maximum value 100 to the vector
 
-![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/Lab2/Lab2_Exercise%204%20Output.png)
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/Lab2/Lab2%20Exercise%204%20Output-%20100.png)
