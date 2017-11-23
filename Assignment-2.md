@@ -24,11 +24,11 @@ python3 predict.py ./trained_model_directory/ new_data.file
 Output will be a product which is enlisted under the parameters object which consists of
 As we see from the graphs, as the quantity of data is increasing, we see a sharp decrease in the loss parameters of our network parameters.
 
-https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_4.png
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_4.png)
 
 At the same time, the accuracy of the complaints processing increased exponentially while dealing with more number of data scales.
 
-https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_5.png
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_5.png)
 
 Input dataset:
 The input data is as follows. The received complaint data is tabulated in the form of received date, related product, issue, company, company location, etc
@@ -36,7 +36,7 @@ Network Visualization:
 The graph below shows the network connections between accuracy, loss and the dropouts.
 We can see how the dropout function restricts a certain amount of neurons on a completely stochastic basis.
 
-https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_3.png
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%202/Documentation/Screenshot_3.png)
 
 Conclusion:
 From the above example of dataset with 11 classes on complaints basis, we can see that the CNN performs pretty simple to implement on a specified task and is computationally efficient.
