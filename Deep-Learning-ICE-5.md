@@ -9,6 +9,4 @@ Once the tensorboard is framed, we see the accuracy and loss graph varying accor
 The accuracy and loss graphs plotted in tensorboard are:
 ![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/ICE5/Documentation/Screenshot_10.png)
 
-
-
-
+As we see from the graphs, the accuracy increases as per epochs while retrieving predictions and at the same time there is decrease in the loss.
