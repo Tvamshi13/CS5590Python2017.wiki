@@ -13,5 +13,4 @@ Task:
 
 ![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/CNN_tensorboard.png)
 
-![]
-(https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/RNN_and_LSTM_tensorboard.png)
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/RNN_and_LSTM_tensorboard.png)
