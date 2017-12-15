@@ -9,6 +9,5 @@ Task:
 
 ![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/LSTM_Classification.png)
 
-![]
-(https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/Screenshot_32.png)
+![](https://github.com/Tvamshi13/CS5590Python2017/blob/master/DeepLearning/Assignment%203/Documentation/Screenshot_32.png)
 
